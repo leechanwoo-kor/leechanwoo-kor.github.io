@@ -1,5 +1,8 @@
 ---
 title: "[Generative Recommendation] (18) 생성형 추천을 실서비스에서 검증한다는 것"
+card_title: "생성형 추천을 실서비스에서 검증한다는 것"
+card_series: "Generative Recommendation · 18"
+card_summary: "새 아이템의 ID 관리와 A/B 테스트 설계를 다루며 연재를 마친다."
 categories:
   - Recommendation System
 tags:

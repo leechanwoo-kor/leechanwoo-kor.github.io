@@ -1,5 +1,8 @@
 ---
 title: "[Generative Recommendation] (15) 정리: 세대별 생성형 추천 모델 비교"
+card_title: "정리: 세대별 생성형 추천 모델 비교"
+card_series: "Generative Recommendation · 15"
+card_summary: "앞에서 다룬 모델들을 여섯 가지 설계 기준으로 정리하고 같은 조건에서 비교한다."
 categories:
   - Recommendation System
 tags:

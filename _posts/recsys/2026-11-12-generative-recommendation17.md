@@ -1,5 +1,8 @@
 ---
 title: "[Generative Recommendation] (17) RQ-VAE를 직접 구현하며 겪은 코드북 붕괴와 해결"
+card_title: "RQ-VAE를 직접 구현하며 겪은 코드북 붕괴와 해결"
+card_series: "Generative Recommendation · 17"
+card_summary: "RQ-VAE 코드북 붕괴를 단계별로 재현하고 해결 방법을 비교한다."
 categories:
   - Recommendation System
 tags:

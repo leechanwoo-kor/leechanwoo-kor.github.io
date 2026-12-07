@@ -1,5 +1,8 @@
 ---
 title: "[Generative Recommendation] (16) Constrained Decoding: 없는 아이템을 생성하지 않게"
+card_title: "Constrained Decoding: 없는 아이템을 생성하지 않게"
+card_series: "Generative Recommendation · 16"
+card_summary: "접두사 트리로 빔 서치를 제한해 실제로 있는 아이템만 생성하게 한다."
 categories:
   - Recommendation System
 tags:

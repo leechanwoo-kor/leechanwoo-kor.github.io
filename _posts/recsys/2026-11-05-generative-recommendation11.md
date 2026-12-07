@@ -1,5 +1,8 @@
 ---
 title: "[Generative Recommendation] (11) LC-Rec (2): 언어와 협업 의미를 잇는 정렬 과제"
+card_title: "LC-Rec (2): 언어와 협업 의미를 잇는 정렬 과제"
+card_series: "Generative Recommendation · 11"
+card_summary: "다섯 가지 정렬 과제로 LLM이 아이템 인덱스의 의미를 익히게 한다."
 categories:
   - Recommendation System
 tags:

@@ -2,6 +2,7 @@
 title: "[Generative Recommendation] (6) DSI에서 TIGER까지: 다음 아이템의 ID를 생성하는 모델"
 card_title: "DSI에서 TIGER까지: 다음 아이템의 ID를 생성하는 모델"
 card_series: "Generative Recommendation · 6"
+card_summary: "문서 ID를 생성하는 DSI와, 이를 추천에 적용한 TIGER를 정리한다."
 categories:
   - Recommendation System
 tags:

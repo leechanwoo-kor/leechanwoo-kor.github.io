@@ -2,6 +2,7 @@
 title: "[Generative Recommendation] (8) TokenRec (1): 협업 신호를 LLM 토큰으로 바꾸는 MQ-Tokenizer"
 card_title: "TokenRec (1): 협업 신호를 LLM 토큰으로 바꾸는 MQ-Tokenizer"
 card_series: "Generative Recommendation · 8"
+card_summary: "GNN이 학습한 협업 표현을 MQ-Tokenizer로 양자화해 LLM이 읽을 수 있는 토큰으로 만든다."
 categories:
   - Recommendation System
 tags:

@@ -1,5 +1,8 @@
 ---
 title: "[Generative Recommendation] (1) 왜 생성형 추천인가: 점수를 매기던 추천에서 아이템을 생성하는 추천으로"
+card_title: "왜 생성형 추천인가: 점수를 매기던 추천에서 아이템을 생성하는 추천으로"
+card_series: "Generative Recommendation · 1"
+card_summary: "아이템에 점수를 매기는 대신 아이템 ID를 직접 생성하는 추천 방식을 소개한다."
 categories:
   - Recommendation System
 tags:

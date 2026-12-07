@@ -1,5 +1,8 @@
 ---
 title: "[Generative Recommendation] (13) EAGER (2): 두 흐름이 서로 배우게 하는 보조 과제"
+card_title: "EAGER (2): 두 흐름이 서로 배우게 하는 보조 과제"
+card_series: "Generative Recommendation · 13"
+card_summary: "대조 학습과 의미 전이라는 두 보조 과제로 행동과 의미 흐름을 연결한다."
 categories:
   - Recommendation System
 tags:

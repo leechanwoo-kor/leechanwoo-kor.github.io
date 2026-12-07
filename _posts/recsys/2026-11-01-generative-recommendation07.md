@@ -2,6 +2,7 @@
 title: "[Generative Recommendation] (7) LETTER: 협업 신호를 담는 학습형 토크나이저"
 card_title: "LETTER: 협업 신호를 담는 학습형 토크나이저"
 card_series: "Generative Recommendation · 7"
+card_summary: "토크나이저 학습에 협업 신호를 더해 Semantic ID의 품질을 높인다."
 categories:
   - Recommendation System
 tags:

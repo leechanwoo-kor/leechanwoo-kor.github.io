@@ -1,5 +1,8 @@
 ---
 title: "[Generative Recommendation] (4) RQ-VAE와 Semantic ID: 잔차를 여러 단계로 양자화해 계층적인 아이템 코드 만들기"
+card_title: "RQ-VAE와 Semantic ID: 잔차를 여러 단계로 양자화해 계층적인 아이템 코드 만들기"
+card_series: "Generative Recommendation · 4"
+card_summary: "잔차를 여러 단계로 양자화하는 RQ-VAE로 계층적인 아이템 코드인 Semantic ID를 만든다."
 categories:
   - Recommendation System
 tags:

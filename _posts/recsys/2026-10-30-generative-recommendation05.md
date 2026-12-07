@@ -1,5 +1,8 @@
 ---
 title: "[Generative Recommendation] (5) 좋은 Semantic ID의 조건: 무엇을 양자화하고, 얼마나 길게 만들고, 어떻게 평가할까"
+card_title: "좋은 Semantic ID의 조건: 무엇을 양자화하고, 얼마나 길게 만들고, 어떻게 평가할까"
+card_series: "Generative Recommendation · 5"
+card_summary: "양자화할 임베딩과 코드 길이에 따라 Semantic ID의 성능이 어떻게 달라지는지 실험한다."
 categories:
   - Recommendation System
 tags:

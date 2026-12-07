@@ -1,5 +1,8 @@
 ---
 title: "[Generative Recommendation] (14) EAGER-LLM: 행동과 의미 인덱스를 함께 LLM에 넣기"
+card_title: "EAGER-LLM: 행동과 의미 인덱스를 함께 LLM에 넣기"
+card_series: "Generative Recommendation · 14"
+card_summary: "행동 인덱스와 의미 인덱스를 이어 붙여 LLM 하나로 생성한다."
 categories:
   - Recommendation System
 tags:

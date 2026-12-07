@@ -1,5 +1,8 @@
 ---
 title: "[Generative Recommendation] (2) 추천 시스템 속 오토인코더: AutoRec, Mult-VAE, 그리고 이산 표현이 필요한 이유"
+card_title: "추천 시스템 속 오토인코더: AutoRec, Mult-VAE, 그리고 이산 표현이 필요한 이유"
+card_series: "Generative Recommendation · 2"
+card_summary: "AutoRec과 Mult-VAE로 오토인코더 기반 추천을 정리하고, 이산 표현이 왜 필요한지 설명한다."
 categories:
   - Recommendation System
 tags:

@@ -1,5 +1,8 @@
 ---
 title: "[Generative Recommendation] (3) 벡터 양자화와 VQ-VAE: 코드북 학습, Straight-Through Estimator, 그리고 코드북 붕괴"
+card_title: "벡터 양자화와 VQ-VAE: 코드북 학습, Straight-Through Estimator, 그리고 코드북 붕괴"
+card_series: "Generative Recommendation · 3"
+card_summary: "VQ-VAE가 표현을 이산 코드로 바꾸는 원리와 코드북 붕괴 문제를 정리한다."
 categories:
   - Recommendation System
 tags:

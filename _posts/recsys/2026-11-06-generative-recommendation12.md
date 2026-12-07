@@ -1,5 +1,8 @@
 ---
 title: "[Generative Recommendation] (12) EAGER (1): 행동과 의미를 따로 생성하는 Two-Stream 구조"
+card_title: "EAGER (1): 행동과 의미를 따로 생성하는 Two-Stream 구조"
+card_series: "Generative Recommendation · 12"
+card_summary: "행동 ID와 의미 ID를 따로 만들어 각각 생성한 뒤 확신도로 합친다."
 categories:
   - Recommendation System
 tags:
