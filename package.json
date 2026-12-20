@@ -22,7 +22,7 @@
     "node": ">=24.15.0"
   },
   "devDependencies": {
-    "jsdom": "31.1.0",
+    "jsdom": "31.3.0",
     "onchange": "^7.1.0",
     "uglify-js": "^3.13.6"
   },
